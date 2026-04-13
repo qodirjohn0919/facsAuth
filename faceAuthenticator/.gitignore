@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Database file (contains user data - exclude from repo)
+*.db
+
+# PyInstaller spec (optional - you can include this if you want)
+# main.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
